@@ -1,5 +1,8 @@
 # ZedG v1.30.2 · 麒麟 V10 x86_64 离线版
 
+> [!IMPORTANT]
+> 项目的维护和后续版本已迁至[内网软件适配与离线发布](https://github.com/wdmJieyao/intranet-software)。这个版本可在[新发布页](https://github.com/wdmJieyao/intranet-software/releases/tag/zedg-v1.30.2-kylin.1)下载，本页原有附件继续可用。
+
 这是 ZedG v1.30.2 的兼容打包。官方 Linux x86_64 主程序需要 glibc 2.43。本包通过静态链接的 PRoot 使用自带的 Linux 用户态、glibc 和 Mesa 软件渲染。普通用户解压即可尝试运行，系统无需安装新版 glibc、Docker 或 GPU 驱动。
 
 ## 下载及启动
